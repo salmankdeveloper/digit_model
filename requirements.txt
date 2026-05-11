@@ -1,0 +1,19 @@
+# ── Deep Learning Framework ───────────────────────────────────────────────────
+# PyTorch (CPU-only build — works on any machine without a GPU)
+# To use a GPU instead, replace with the CUDA build from https://pytorch.org
+torch==2.11.0+cpu
+torchvision==0.26.0+cpu
+
+# ── API Server ────────────────────────────────────────────────────────────────
+fastapi==0.136.1           # Web framework for the prediction endpoint
+uvicorn==0.46.0            # ASGI server that runs FastAPI
+python-multipart==0.0.28   # Required to receive file uploads in FastAPI
+
+# ── Image Processing ──────────────────────────────────────────────────────────
+pillow==12.1.1             # Opens, resizes and converts uploaded images
+
+# ── Numerical Computing ───────────────────────────────────────────────────────
+numpy==2.4.3               # Array operations (used internally by PyTorch)
+
+# ── How to install ────────────────────────────────────────────────────────────
+# pip install -r requirements.txt --index-url https://download.pytorch.org/whl/cpu

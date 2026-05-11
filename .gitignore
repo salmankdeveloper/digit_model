@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# PyTorch model weights (large binary files)
+# The trained model is tracked — comment out the line below if you want to exclude it
+# model/*.pth
+
+# Dataset — too large to store in git
+handDigitDataset/
+
+# MNIST / torchvision auto-downloaded data
+data/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Distribution
+dist/
+build/
+*.egg-info/
